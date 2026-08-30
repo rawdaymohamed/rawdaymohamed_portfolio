@@ -3,10 +3,7 @@ import Image from "next/image";
 
 const About = () => {
   return (
-    <div
-      id="about"
-      className="h-screen w-full px-[12%] py-10 scroll-mt-20 mb-5"
-    >
+    <div id="about" className="w-full px-[12%] py-10 scroll-mt-20">
       <div className="flex flex-col gap-4 md:gap-5">
         <h4 className="text-center text-lg md:text-2xl font-ovo">
           Introduction

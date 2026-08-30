@@ -17,21 +17,21 @@ const Navbar = () => {
   }, []);
   return (
     <>
-      <div className="fixed inset-0 -z-10 translate-y-[-80%] ">
+      {/* <div className="fixed inset-0 -z-10 translate-y-[-80%] ">
         <Image
           src={assets.header_bg_color}
           alt="header backgroud"
           className="w-full"
         />
-      </div>
+      </div> */}
       <nav
-        className={`fixed w-full flex items-center justify-between gap-3 px-5 lg:px-8 xl:px-40 py-4 z-50 ${isScolling && "bg-white/50 backdrop-blur-2xl shadow-sm"}`}
+        className={`fixed w-full flex items-center justify-between gap-3 px-5 lg:px-8 xl:px-40 py-4 z-50 ${isScolling && "bg-white/50 backdrop-blur-lg shadow-sm"}`}
       >
         <Link href="#top">
           <Image src={assets.logo} className="cursor-pointer w-28" alt="logo" />
         </Link>
         <ul
-          className={`hidden md:flex items-center gap-6 lg:gap-8 px-12 py-4 rounded-full ${isScolling || "bg-white/50 shadow-sm"}`}
+          className={`hidden lg:flex items-center gap-6 lg:gap-8 px-12 py-4 rounded-full ${isScolling || "bg-white/50 shadow-sm"}`}
         >
           <li>
             <Link href="#top" className="font-ovo">
@@ -75,7 +75,7 @@ const Navbar = () => {
             <Image src={assets.arrow_icon} className="w-3" alt="contact" />
           </Link>
           <button
-            className="block md:hidden"
+            className="block lg:hidden"
             onClick={() => setMobilMenuOpen(true)}
           >
             <Image src={assets.menu_black} alt="Mobile Menu" className="w-6" />
@@ -84,7 +84,7 @@ const Navbar = () => {
         {/* Mobile Menu */}
 
         <ul
-          className={`flex flex-col gap-4 py-20 px-10 md:hidden fixed top-0 bottom-0 right-0 w-64 bg-rose-50 h-screen z-50 transition-transform duration-500 ease-in-out ${mobileMenuOpen ? "translate-x-0" : "translate-x-full"}`}
+          className={`flex flex-col gap-4 py-20 px-10 lg:hidden fixed top-0 bottom-0 right-0 w-64 bg-rose-50 h-screen z-50 transition-transform duration-500 ease-in-out ${mobileMenuOpen ? "translate-x-0" : "translate-x-full"}`}
         >
           <button
             className="absolute right-6 top-6"
