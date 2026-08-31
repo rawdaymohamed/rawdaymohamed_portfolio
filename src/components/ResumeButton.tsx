@@ -1,21 +1,25 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
 import { assets } from "../../assets/assets";
-import { useTheme } from "next-themes";
 import { motion } from "motion/react";
+import { buttonHover, buttonTap } from "@/lib/animations";
+
 const ResumeButton = () => {
   return (
     <motion.a
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, delay: 1.2 }}
+      whileHover={buttonHover}
+      whileTap={buttonTap}
       href="/sample-resume.pdf"
       download
-      className="flex items-center gap-4 border dark:bg-white border-gray-800 px-7 py-3 rounded-full"
+      className="group flex items-center gap-4 border dark:bg-white border-gray-800 px-7 py-3 rounded-full"
     >
       <span className="font-outfit text-gray-800">my resume</span>
-      <Image src={assets.download_icon} alt="arrow" className="w-4" />
+      <span
+        aria-hidden="true"
+        className="flex transition-transform duration-200 group-hover:translate-y-0.5"
+      >
+        <Image src={assets.download_icon} alt="arrow" className="w-4" />
+      </span>
     </motion.a>
   );
 };
