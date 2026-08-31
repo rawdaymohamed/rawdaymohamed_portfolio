@@ -108,31 +108,29 @@ export const serviceData = [
   {
     id: 1,
     icon: assets.web_icon,
-    title: "MERN Stack Application",
-    description: "Web development is the process of building, programming...",
+    title: "Web Application",
+    description: "Full Stack Web development using MERN Stack / NextJS...",
     link: "",
   },
   {
     id: 2,
     icon: assets.mobile_icon,
-    title: "Next.js Applications",
-    description:
-      "Mobile app development involves creating software for mobile devices...",
+    title: "Mobile Applications",
+    description: "Mobile app development using React Native...",
     link: "",
   },
   {
     id: 3,
     icon: assets.ui_icon,
     title: "UI/UX design",
-    description:
-      "UI/UX design focuses on creating a seamless user experience...",
+    description: "UI/UX design using Figma...",
     link: "",
   },
   {
     id: 4,
     icon: assets.graphics_icon,
     title: "Graphics design",
-    description: "Creative design solutions to enhance visual communication...",
+    description: "Creative design solutions usng Canva / Figma...",
     link: "",
   },
 ];
