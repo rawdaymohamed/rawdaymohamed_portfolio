@@ -1,26 +1,51 @@
+"use client";
 import Image from "next/image";
 import { assets, workData } from "../../assets/assets";
-import Link from "next/link";
-
+import { useMountedTheme } from "@/hooks/useMountedTheme";
+import { motion } from "motion/react";
 const Work = () => {
+  const { isDarkMode } = useMountedTheme();
   return (
-    <div id="work" className="w-full px-[12%] py-10 scroll-mt-20 ">
+    <motion.div
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      transition={{ duration: 0.6, delay: 0.3 }}
+      id="work"
+      className="py-10 w-full px-[12%] scroll-mt-20 flex flex-col justify-center"
+    >
       <div className="flex flex-col gap-4 md:gap-5">
-        <h4 className="text-center text-lg md:text-2xl font-ovo">
+        <motion.h4
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
+          className="text-center text-lg md:text-2xl font-ovo"
+        >
           My Portfolio
-        </h4>
-        <h2 className="text-3xl lg:text-5xl text-center mb-6">Latest Work</h2>
-        <ul className="my-4 grid grid-cols-(--my-grid-cols) justify-center gap-3 md:gap-6">
+        </motion.h4>
+        <motion.h2
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.7 }}
+          className="text-3xl lg:text-5xl text-center mb-6"
+        >
+          Latest Work
+        </motion.h2>
+        <motion.ul
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.8 }}
+          className="my-4 grid grid-cols-(--my-grid-cols) justify-center gap-3 md:gap-6"
+        >
           {workData.map(({ id, title, bgImage, description }) => (
-            <li
+            <motion.li
               key={id}
               className="group cursor-pointer font-outfit flex flex-col items-center justify-center gap-3 aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative"
               style={{ backgroundImage: `url(${bgImage})` }}
             >
               <div className="rounded-lg">
-                <div className="w-10/12 absolute bottom-5 left-1/2 -translate-x-1/2 flex justify-between items-center bg-white px-3 py-5 rounded-lg duration-500 group-hover:bottom-7">
+                <div className="w-10/12 absolute bottom-5 left-1/2 -translate-x-1/2 flex justify-between items-center bg-white px-6 py-5 rounded-lg duration-500 group-hover:bottom-7">
                   <div>
-                    <h3 className="font-semibold">{title}</h3>
+                    <h3 className="font-semibold text-gray-700">{title}</h3>
                     <p className="text-sm text-gray-500">{description}</p>
                   </div>
                   <div className="border border-black rounded-full w-9 aspect-square flex justify-center items-center shadow-[2px_2px_black] group-hover:bg-lime-300 transition duration-700">
@@ -32,23 +57,27 @@ const Work = () => {
                   </div>
                 </div>
               </div>
-            </li>
+            </motion.li>
           ))}
-        </ul>
-
-        <Link
+        </motion.ul>
+        <motion.a
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 1 }}
           href=""
-          className="my-4 mx-auto w-fit hover:bg-light-hover transition duration-500 text-gray-500 border border-[0.5px] border-gray-400 flex gap-3 items-center justify-center px-8 py-3 rounded-full"
+          type="submit"
+          className="flex gap-2 items-center cursor-pointer bg-black/80 hover:bg-black border dark:border-white/20 dark:bg-transparent px-8 py-4 w-fit mx-auto rounded-full hover:-translate-y-1 mt-5 transition duration-500 dark:hover:bg-dark-hover"
         >
-          <span>Show more</span>
+          <span className="text-white dark:text-white text-lg">View more</span>
+
           <Image
-            src={assets.right_arrow_bold}
-            alt="arrow icon"
+            src={isDarkMode ? assets.right_arrow : assets.right_arrow_white}
+            alt="arrow"
             className="w-4"
           />
-        </Link>
+        </motion.a>
       </div>
-    </div>
+    </motion.div>
   );
 };
 
