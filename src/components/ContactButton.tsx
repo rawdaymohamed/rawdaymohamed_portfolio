@@ -11,10 +11,10 @@ const ContactButton = () => {
     <motion.a
       whileHover={buttonHover}
       whileTap={buttonTap}
-      href="#contact"
+      href="#work"
       className="group flex items-center gap-4 bg-black text-white dark:bg-transparent dark:text-white px-7 py-3 rounded-full border dark:border-white"
     >
-      <span className="font-outfit">connect with me</span>
+      <span className="font-outfit">my work</span>
       <span
         aria-hidden="true"
         className="flex transition-transform duration-200 group-hover:translate-x-1"

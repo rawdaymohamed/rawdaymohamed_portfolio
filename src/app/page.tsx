@@ -14,7 +14,7 @@ const Home = () => {
       <About />
       <Services />
       <Work />
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </div>
   );
