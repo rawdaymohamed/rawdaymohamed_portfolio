@@ -86,9 +86,10 @@ export const assets = {
 export const workData = [
   {
     id: 1,
-    title: "Frontend project",
-    description: "Web Design",
-    bgImage: "/work-1.png",
+    title: "CartFlow",
+    description: "Full-stack e-commerce platform",
+    bgImage: "/project-1.png",
+    href: "https://cart-flow-app.vercel.app"
   },
   {
     id: 2,

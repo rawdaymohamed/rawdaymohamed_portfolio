@@ -40,7 +40,7 @@ const Work = () => {
           className="my-4 grid grid-cols-(--my-grid-cols) justify-center gap-3 md:gap-6"
         >
           {workData.map(({ id, title, bgImage, description }) => (
-            <motion.li
+            <motion.div
               key={id}
               variants={fadeUp}
               whileHover="hover"
@@ -55,7 +55,9 @@ const Work = () => {
                 className="absolute inset-0 bg-cover bg-center"
                 style={{ backgroundImage: `url(${bgImage})` }}
               />
-              <motion.div
+              <motion.a
+                target="_blank" rel="noopener noreferrer"
+                href={workData.find(item => item.id === id)?.href || "#"}
                 variants={{
                   hover: { opacity: 1 },
                 }}
@@ -89,14 +91,15 @@ const Work = () => {
                   </motion.div>
                 </motion.div>
               </div>
-            </motion.li>
+            </motion.div>
           ))}
         </motion.ul>
         <motion.a
           variants={fadeUp}
           whileHover={buttonHover}
           whileTap={buttonTap}
-          href=""
+          href="https://github.com/rawdaymohamed"
+          target="_blank" rel="noopener noreferrer"
           type="submit"
           className="group flex gap-2 items-center cursor-pointer bg-black/80 hover:bg-black border dark:border-white/20 dark:bg-transparent px-8 py-4 w-fit mx-auto rounded-full mt-5 transition-colors duration-500 dark:hover:bg-dark-hover"
         >
