@@ -19,7 +19,7 @@ const Footer = () => {
           />
         </Link>
 
-        <small className="font-outfit">
+        <small className="font-outfit text-right">
           &copy;{new Date().getFullYear()} Rawda Yasser. All rights reserved.
         </small>
       </div>

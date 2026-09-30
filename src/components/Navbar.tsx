@@ -12,7 +12,7 @@ const navLinks = [
   { href: "#about", label: "About me" },
   { href: "#services", label: "Services" },
   { href: "#work", label: "My Work" },
-  { href: "#contact", label: "Contact me" },
+  // { href: "#contact", label: "Contact me" },
 ];
 
 const Navbar = () => {
@@ -87,7 +87,7 @@ const Navbar = () => {
             />
           </button>
 
-          <motion.div whileHover={{ y: -2 }} whileTap={buttonTap}>
+          {/* <motion.div whileHover={{ y: -2 }} whileTap={buttonTap}>
             <Link
               href="#contact"
               className="font-ovo hidden md:flex gap-3 items-center px-10 py-2.5 border border-gray-500 dark:border-white/50 rounded-full "
@@ -99,7 +99,7 @@ const Navbar = () => {
                 alt="contact"
               />
             </Link>
-          </motion.div>
+          </motion.div> */}
           <button
             className="block lg:hidden"
             onClick={() => setMobilMenuOpen(true)}
