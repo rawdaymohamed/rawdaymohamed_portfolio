@@ -1,3 +1,9 @@
+import {
+  Layers3,
+  Monitor,
+  ServerCog,
+  Bug,
+} from "lucide-react";
 import user_image from "./rawdayasser.png";
 import code_icon from "./code-icon.png";
 import code_icon_dark from "./code-icon-dark.png";
@@ -107,34 +113,37 @@ export const workData = [
 export const serviceData = [
   {
     id: 1,
-    icon: assets.web_icon,
-    title: "Web Application",
-    description: "Full Stack Web development using MERN Stack / NextJS...",
+    icon: Layers3,
+    title: "Full-Stack Web Applications",
+    description:
+      "Build complete web applications using React, Next.js, Node.js, Express, and MongoDB.",
     link: "",
   },
   {
     id: 2,
-    icon: assets.mobile_icon,
-    title: "Mobile Applications",
-    description: "Mobile app development using React Native...",
+    icon: Monitor,
+    title: "Frontend Development",
+    description:
+      "Build responsive, modern interfaces using React, Next.js, and Tailwind CSS.",
     link: "",
   },
   {
     id: 3,
-    icon: assets.ui_icon,
-    title: "UI/UX design",
-    description: "UI/UX design using Figma...",
+    icon: ServerCog,
+    title: "Backend & API Development",
+    description:
+      "Build secure REST APIs, authentication systems, databases, and server-side functionality with Node.js, Express, and MongoDB.",
     link: "",
   },
   {
     id: 4,
-    icon: assets.graphics_icon,
-    title: "Graphics design",
-    description: "Creative design solutions usng Canva / Figma...",
+    icon: Bug,
+    title: "Bug Fixes & Feature Development",
+    description:
+      "Fix bugs, improve existing MERN applications, and develop new features and integrations.",
     link: "",
   },
 ];
-
 export const infoList = [
   {
     icon: assets.code_icon,

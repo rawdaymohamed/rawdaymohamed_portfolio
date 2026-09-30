@@ -37,7 +37,7 @@ const Services = () => {
           variants={staggerContainer}
           className="my-4  grid grid-cols-(--my-grid-cols) justify-center gap-3 md:gap-6"
         >
-          {serviceData.map(({ id, title, description, icon }) => (
+          {serviceData.map(({ id, title, description, icon: Icon }) => (
             <motion.li
               key={id}
               variants={fadeUp}
@@ -45,7 +45,9 @@ const Services = () => {
               whileTap={cardTap}
               className="cursor-pointer border border-[0.5px] border-gray-300 rounded-md px-8 py-12 flex flex-col gap-3 md:gap-5  hover:bg-light-hover dark:hover:bg-dark-hover hover:shadow-black dark:hover:shadow-white transition-colors duration-500"
             >
-              <Image src={icon} alt={title} className="w-8 md:w-10" />
+              <div className="w-10 h-10 rounded-lg bg-pink-500 flex items-center justify-center">
+                <Icon className="w-5 h-5 text-white" strokeWidth={2} />
+              </div>
               <h3 className="font-outfit font-semibold text-md md:text-lg">
                 {title}
               </h3>
