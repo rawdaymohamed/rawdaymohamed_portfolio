@@ -15,7 +15,7 @@ const ovo = Ovo({
 
 export const metadata: Metadata = {
   title: "Rawda Yasser | Portfolio",
-  description: "Rawda Yasser Portfolio MERN Stack and NextJS",
+  description: "Rawda Yasser Portfolio MERN Stack and NextJS Developer",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
