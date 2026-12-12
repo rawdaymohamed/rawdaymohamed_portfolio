@@ -51,10 +51,7 @@ const About = () => {
               alt="Rawda Yasser"
             />
           </motion.div>
-          <motion.div
-            variants={fadeIn}
-            className="flex-1"
-          >
+          <motion.div variants={fadeIn} className="flex-1">
             <p className="font-light max-w-3xl mb-10 font-ovo text-md sm:text-lg md:text-xl text-center md:text-left md:leading-10">
               I am an experienced MERN Stack Developer with a two years of
               professional expertise in the field. Throughout my career, I have

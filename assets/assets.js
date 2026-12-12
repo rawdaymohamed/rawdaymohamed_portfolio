@@ -1,9 +1,4 @@
-import {
-  Layers3,
-  Monitor,
-  ServerCog,
-  Bug,
-} from "lucide-react";
+import { Layers3, Monitor, ServerCog, Bug } from "lucide-react";
 import user_image from "./rawdayasser.png";
 import code_icon from "./code-icon.png";
 import code_icon_dark from "./code-icon-dark.png";
@@ -89,7 +84,7 @@ export const workData = [
     title: "CartFlow",
     description: "Full-stack e-commerce platform",
     bgImage: "/project-1.png",
-    href: "https://cart-flow-app.vercel.app"
+    href: "https://cart-flow-app.vercel.app",
   },
   {
     id: 2,
@@ -117,7 +112,7 @@ export const serviceData = [
     icon: Layers3,
     title: "Full-Stack Web Applications",
     description:
-      "Build complete web applications using React, Next.js, Node.js, Express, and MongoDB.",
+      "Build complete web applications using MERN Stack, NextJS, NestJS and React Native.",
     link: "",
   },
   {
@@ -125,7 +120,7 @@ export const serviceData = [
     icon: Monitor,
     title: "Frontend Development",
     description:
-      "Build responsive, modern interfaces using React, Next.js, and Tailwind CSS.",
+      "Build responsive, modern interfaces using React, React Native, Next.js, and Tailwind CSS.",
     link: "",
   },
   {
@@ -133,7 +128,7 @@ export const serviceData = [
     icon: ServerCog,
     title: "Backend & API Development",
     description:
-      "Build secure REST APIs, authentication systems, databases, and server-side functionality with Node.js, Express, and MongoDB.",
+      "Build secure REST APIs, authentication systems, databases, and server-side functionality with ExpressJS and NestJS.",
     link: "",
   },
   {
@@ -150,13 +145,13 @@ export const infoList = [
     icon: assets.code_icon,
     iconDark: assets.code_icon_dark,
     title: "Stack",
-    description: "MERN Stack, NextJS, and Tailwind CSS",
+    description: "MERN Stack, NextJS, NestJS, and React Native",
   },
   {
     icon: assets.edu_icon,
     iconDark: assets.edu_icon_dark,
     title: "Education",
-    description: "B.Tech in Computer Science",
+    description: "Bachelors in Computer Science",
   },
   {
     icon: assets.project_icon,
