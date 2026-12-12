@@ -88,9 +88,10 @@ export const workData = [
   },
   {
     id: 2,
-    title: "Geo based app",
-    description: "Mobile App",
-    bgImage: "/work-2.png",
+    title: "ClientFlow",
+    description: "Full-stack CRM platform",
+    bgImage: "/project-2.png",
+    href: "https://my-client-flow.vercel.app",
   },
   {
     id: 3,
