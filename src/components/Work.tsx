@@ -39,9 +39,13 @@ const Work = () => {
           variants={staggerContainer}
           className="my-4 grid grid-cols-(--my-grid-cols) justify-center gap-3 md:gap-6"
         >
-          {workData.map(({ id, title, bgImage, description }) => (
-            <motion.div
+          {workData.map(({ id, title, bgImage, description, href }) => (
+            <motion.a
               key={id}
+              href={href || "#"}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`View ${title} (opens in a new tab)`}
               variants={fadeUp}
               whileHover="hover"
               whileTap={{ scale: 0.98 }}
@@ -55,9 +59,7 @@ const Work = () => {
                 className="absolute inset-0 bg-cover bg-center"
                 style={{ backgroundImage: `url(${bgImage})` }}
               />
-              <motion.a
-                target="_blank" rel="noopener noreferrer"
-                href={workData.find(item => item.id === id)?.href || "#"}
+              <motion.div
                 variants={{
                   hover: { opacity: 1 },
                 }}
@@ -78,7 +80,11 @@ const Work = () => {
                   </div>
                   <motion.div
                     variants={{
-                      hover: { rotate: -10, scale: 1.08, backgroundColor: "#bef264" },
+                      hover: {
+                        rotate: -10,
+                        scale: 1.08,
+                        backgroundColor: "#bef264",
+                      },
                     }}
                     transition={{ duration: 0.25, ease: "easeOut" }}
                     className="border border-black rounded-full w-9 aspect-square flex justify-center items-center shadow-[2px_2px_black]"
@@ -91,7 +97,7 @@ const Work = () => {
                   </motion.div>
                 </motion.div>
               </div>
-            </motion.div>
+            </motion.a>
           ))}
         </motion.ul>
         <motion.a
@@ -99,7 +105,8 @@ const Work = () => {
           whileHover={buttonHover}
           whileTap={buttonTap}
           href="https://github.com/rawdaymohamed"
-          target="_blank" rel="noopener noreferrer"
+          target="_blank"
+          rel="noopener noreferrer"
           type="submit"
           className="group flex gap-2 items-center cursor-pointer bg-black/80 hover:bg-black border dark:border-white/20 dark:bg-transparent px-8 py-4 w-fit mx-auto rounded-full mt-5 transition-colors duration-500 dark:hover:bg-dark-hover"
         >
