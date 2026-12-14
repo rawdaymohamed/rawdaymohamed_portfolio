@@ -95,9 +95,10 @@ export const workData = [
   },
   {
     id: 3,
-    title: "Photography site",
-    description: "Web Design",
-    bgImage: "/work-3.png",
+    title: "Expensify",
+    description: "MERN Stack Expense Tracker Web App",
+    bgImage: "/project-3.png",
+    href: "https://itsexpensify.vercel.app",
   },
   {
     id: 4,
