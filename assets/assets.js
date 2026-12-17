@@ -100,12 +100,6 @@ export const workData = [
     bgImage: "/project-3.png",
     href: "https://itsexpensify.vercel.app",
   },
-  {
-    id: 4,
-    title: "UI/UX designing",
-    description: "UI/UX Design",
-    bgImage: "/work-4.png",
-  },
 ];
 
 export const serviceData = [
