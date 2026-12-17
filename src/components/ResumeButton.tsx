@@ -9,7 +9,7 @@ const ResumeButton = () => {
     <motion.a
       whileHover={buttonHover}
       whileTap={buttonTap}
-      href="/sample-resume.pdf"
+      href="/Rawda_Yasser_Full_Stack_Developer_Resume.pdf"
       download
       className="group flex items-center gap-4 border dark:bg-white border-gray-800 px-7 py-3 rounded-full"
     >
